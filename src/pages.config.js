@@ -16,6 +16,7 @@ import PrivacyPolicy from './pages/PrivacyPolicy';
 import PrivacyPolicyEn from './pages/PrivacyPolicyEn';
 import TermsOfService from './pages/TermsOfService';
 import NoqtaChatEula from './pages/NoqtaChatEula';
+import NoqtaChatPrivacy from './pages/NoqtaChatPrivacy';
 import Zidx24Eula from './pages/Zidx24Eula';
 import Zidx24EulaAr from './pages/Zidx24EulaAr';
 import beau10 from './pages/beau10';
@@ -67,6 +68,8 @@ export const PAGES = {
     NoqtaChatEula,
     'noqtachat-eula': NoqtaChatEula,
     'noqtachat/eula': NoqtaChatEula,
+    NoqtaChatPrivacy,
+    'noqtachat/privacy': NoqtaChatPrivacy,
     EULA: Zidx24Eula,
     'EULA/ar': Zidx24EulaAr,
     Zidx24Eula,
