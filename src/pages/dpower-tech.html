@@ -55,7 +55,6 @@
   .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--ink-line) 1px,transparent 1px),linear-gradient(90deg,var(--ink-line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 80% 70% at 30% 20%,#000 30%,transparent 75%);opacity:.55;}
   .hero::after{content:"";position:absolute;width:700px;height:700px;left:-200px;top:-260px;background:radial-gradient(circle,rgba(47,107,255,.28),transparent 65%);}
   .hero .wrap{position:relative;z-index:2;}
-  .opt{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);border:1px solid currentColor;border-radius:999px;padding:2px 10px;margin-inline-start:8px;vertical-align:middle;}
   .tag{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;color:var(--on-ink-muted);border:1px solid var(--ink-line);border-radius:999px;padding:6px 14px;margin-bottom:28px;}
   .tag .dot{width:7px;height:7px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 4px rgba(0,179,164,.18);}
   .hero h1{font-size:clamp(34px,5.6vw,62px);line-height:1.25;font-weight:700;max-width:900px;letter-spacing:-.3px;}
@@ -86,7 +85,7 @@
   .block-title .k{font-family:'IBM Plex Mono','IBM Plex Sans Arabic';font-size:12px;color:var(--accent);background:rgba(47,107,255,.08);border:1px solid rgba(47,107,255,.22);padding:2px 9px;border-radius:6px;}
 
   /* ---------- exec summary ---------- */
-  .outcomes{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;}
+  .outcomes{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;}
   .outcome{background:var(--card);padding:30px 26px;}
   .outcome .o-k{font-family:'IBM Plex Mono','IBM Plex Sans Arabic';font-size:12px;color:var(--accent);margin-bottom:14px;}
   .outcome h3{margin-bottom:10px;}
@@ -132,8 +131,6 @@
   .node.dashed{border-style:dashed;}
   .row-nodes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;}
   .row-nodes .node{margin-bottom:0;}
-  .scatter{display:flex;flex-wrap:wrap;gap:6px;}
-  .scatter span{font-size:12px;border:1px dashed #C6CBD8;border-radius:6px;padding:3px 9px;color:var(--muted);background:#fff;}
   .tenants{display:flex;gap:6px;margin-top:8px;}
   .tenants i{flex:1;font-style:normal;font-size:11px;text-align:center;padding:5px 0;border-radius:6px;background:#fff;border:1px solid rgba(47,107,255,.25);color:var(--accent);font-family:'IBM Plex Mono','IBM Plex Sans Arabic';}
 
@@ -200,17 +197,6 @@
   .mx-legend i{width:18px;height:8px;border-radius:3px;display:inline-block;}
 
   /* vendors */
-  .vd{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
-  .vd > div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;}
-  .vd small{font-size:11px;letter-spacing:.6px;color:var(--accent);display:block;margin-bottom:4px;}
-  .vd b{display:block;font-size:14.5px;font-weight:600;margin-bottom:4px;}
-  .vd p{font-size:12.5px;color:var(--muted);line-height:1.65;}
-  .registry{margin-top:22px;}
-  .registry table{min-width:720px;font-size:13px;}
-  .registry td{font-family:'IBM Plex Mono','IBM Plex Sans Arabic';}
-  .registry .stat{font-size:11.5px;padding:2px 8px;border-radius:999px;}
-  .stat.ok{background:rgba(20,147,91,.1);color:var(--green);}
-  .stat.soon{background:rgba(227,155,27,.14);color:#A86E05;}
 
   /* security (dark) */
   .sec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
@@ -234,7 +220,7 @@
   .own p{font-size:13.5px;color:var(--on-ink-muted);}
 
   /* kpis */
-  .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .kpi{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
   .kpi > div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;}
   .kpi .v{font-family:'IBM Plex Mono','IBM Plex Sans Arabic';font-size:32px;font-weight:600;color:var(--accent);line-height:1.1;direction:ltr;text-align:right;}
   .kpi .v.ar{direction:rtl;font-family:'IBM Plex Sans Arabic';font-weight:700;}
@@ -256,7 +242,7 @@
 
   @media (max-width:960px){
     .outcomes,.grid-3,.sec-grid,.steps,.kpi{grid-template-columns:1fr;}
-    .implic,.vd,.own{grid-template-columns:1fr 1fr;}
+    .implic,.own{grid-template-columns:1fr 1fr;}
     .pipe{grid-template-columns:1fr 1fr;}
     .arch{grid-template-columns:1fr;gap:12px;}
     .arch-arrow svg{transform:rotate(-90deg);}
@@ -273,7 +259,7 @@
     .ch{padding:64px 0;}
     .ch-head{grid-template-columns:1fr;gap:10px;margin-bottom:32px;}
     .ch-num{font-size:40px;}
-    .find-grid,.grid-2,.implic,.vd,.own,.pipe,.row-nodes{grid-template-columns:1fr;}
+    .find-grid,.grid-2,.implic,.own,.pipe,.row-nodes{grid-template-columns:1fr;}
     .nav-links{display:none;}
     .hero{padding-top:64px;}
     .hero .lead{font-size:16px;}
@@ -303,7 +289,6 @@
       <a href="#arch">البنية</a>
       <a href="#p1">dpower.sa</a>
       <a href="#p2">app.dpower.sa</a>
-      <a href="#p3">المزودون</a>
       <a href="#security">الأمان</a>
       <a href="#next">البدء</a>
     </nav>
@@ -316,10 +301,10 @@
   <div class="wrap">
     <div class="tag"><span class="dot"></span>عرض فني للخدمات التقنية · مُعد لـ دي باور لخدمات الأعمال</div>
     <h1>الإدارة التقنية <span class="hl">لأدوات ومنصات</span><br>شركة دي باور</h1>
-    <p class="lead">نتولى في نقطتين المسؤولية التقنية كاملة: <b>نستمر</b> في دعم المنصة الحالية التي يعمل عليها فريقكم كل يوم، و<b>نستكمل</b> بناء المنصة الجديدة إلى أكمل جاهزية وننقل إليها البيانات والموظفين والصلاحيات دون أن يتوقف العمل، واختيارياً <b>ندير</b> اشتراكات مزودي الخدمات التقنية من طرف ثالث من نقطة واحدة.</p>
+    <p class="lead">نتولى في نقطتين المسؤولية التقنية عن منصتي دي باور: <b>نستمر</b> في دعم المنصة الحالية التي يعمل عليها فريقكم كل يوم، و<b>نستكمل</b> بناء المنصة الجديدة إلى أكمل جاهزية وننقل إليها البيانات والموظفين والصلاحيات دون أن يتوقف العمل.</p>
     <div class="meta">
       <div><small>الجهة</small><span>دي باور لخدمات الأعمال</span></div>
-      <div><small>النطاق</small><span>3 محاور · منصتان · 7+ مزودين</span></div>
+      <div><small>النطاق</small><span>محوران · منصتان</span></div>
       <div><small>الإطار الزمني</small><span>شراكة مستمرة حتى الاستقرار التقني</span></div>
       <div><small>الإصدار</small><span class="mono">v2 · نوفمبر 2026</span></div>
     </div>
@@ -335,7 +320,7 @@
       <div class="ch-num">01</div>
       <div>
         <div class="ch-kicker">الملخص التنفيذي</div>
-        <h2>ثلاث نتائج نلتزم بها</h2>
+        <h2>نتيجتان نلتزم بهما</h2>
         <p class="ch-intro">نحن لا نعرض عليكم ساعات برمجة، بل جهة واحدة مسؤولة عن أن تعمل التقنية في دي باور كما يجب، وأن تخدم المنصة الجديدة فريقكم بأكمل جاهزية.</p>
       </div>
     </div>
@@ -353,15 +338,9 @@
         <h3>استكمال بناء المنصة إلى أكمل جاهزية</h3>
         <p>واجهات مكتملة، وانتقال موثّق بلا فقد بيانات، وصلاحيات مضبوطة لكل دور، ومنصة مستقرة وآمنة يعتمد عليها فريقكم يومياً.</p>
       </div>
-      <div class="outcome">
-        <div class="o-dom">Cloud · Mail · Tools</div>
-        <div class="o-k">النتيجة 03</div>
-        <h3>إدارة اشتراكات مزودي خدمات تقنية طرف ثالث <span class="opt">اختياري</span></h3>
-        <p>سجل واحد لكل الخدمات والاشتراكات والتجديدات، وحسابات تُفتح وتُغلق مع الموظفين في نفس اليوم، وتكاليف تُراجع بانتظام.</p>
-      </div>
     </div>
 
-    <div class="pull reveal">معيارنا الوحيد للنجاح: أن يؤدي فريق دي باور عمله <span>دون أن تعطّله التقنية</span>، على منصة مكتملة وأدوات تعمل كما يجب.</div>
+    <div class="pull reveal">معيارنا الوحيد للنجاح: أن يؤدي فريق دي باور عمله <span>دون أن تعطّله التقنية</span>، على منصة مكتملة تعمل كما يجب.</div>
   </div>
 </section>
 
@@ -408,7 +387,7 @@
       <div>
         <div class="ch-kicker">من الوضع الحالي إلى المستهدف</div>
         <h2>شكل التقنية في دي باور عند الاستقرار</h2>
-        <p class="ch-intro">اليوم كل منصة وكل مزود جزيرة مستقلة. المستهدف أن تكون المنصة الجديدة هي المركز، وحولها طبقات مشتركة للأمان والمراقبة والنسخ الاحتياطي، وجهة واحدة مسؤولة عن الكل.</p>
+        <p class="ch-intro">اليوم كل منصة جزيرة مستقلة. المستهدف أن تكون المنصة الجديدة هي المركز، وحولها طبقات مشتركة للأمان والمراقبة والنسخ الاحتياطي، وجهة واحدة مسؤولة عن المنصتين.</p>
       </div>
     </div>
 
@@ -421,10 +400,6 @@
         </div>
         <div class="node"><b>البيانات والموظفون</b><small>في المنصة القديمة، والانتقال لم يبدأ</small></div>
         <div class="node"><b>البريد</b><small>على نفس الاستضافة المشتركة</small></div>
-        <div class="node"><b>المزودون والأدوات</b>
-          <div class="scatter" style="margin-top:8px;"><span>اتصال سحابي</span><span>استضافة</span><span>VPS</span><span>بريد</span><span>بتركس24</span><span>جوجل ميت</span><span>ChatGPT</span></div>
-          <small style="display:block;margin-top:8px;">كل مزود بحساب ومسؤول مختلف، ولا يوجد سجل موحّد</small>
-        </div>
       </div>
 
       <div class="arch-arrow"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div>
@@ -442,7 +417,6 @@
           <div class="node"><b>مراقبة ونسخ احتياطي</b><small>يومي مع اختبار استعادة</small></div>
           <div class="node"><b>dpower.sa</b><small>موقع تعريفي أو مؤرشف</small></div>
         </div>
-        <div class="node"><b>سجل موحّد للمزودين</b><small>ملكية دي باور · إدارة نقطتين · تجديدات مجدولة</small></div>
       </div>
     </div>
   </div>
@@ -617,58 +591,11 @@
   </div>
 </section>
 
-<!-- ============ 06 PILLAR 3 ============ -->
-<section class="ch" id="p3">
-  <div class="wrap">
-    <div class="ch-head reveal">
-      <div class="ch-num">06</div>
-      <div>
-        <div class="ch-kicker">المحور الثالث</div>
-        <h2>إدارة اشتراكات مزودي خدمات تقنية طرف ثالث <span class="opt">اختياري</span></h2>
-        <p class="ch-intro">إدارة الاشتراكات والدعم الفني الأساسي. هذا المحور اختياري، ويمكن لدي باور اعتماده مع المحورين الأول والثاني أو الاستغناء عنه. نكون الطرف الذي يتواصل مع كل مزود نيابةً عنكم. الحسابات والفواتير والملكية تبقى باسم دي باور، ونتولى نحن الإعداد والمتابعة والتجديد.</p>
-      </div>
-    </div>
-
-    <div class="vd reveal">
-      <div><small>اتصالات</small><b>الاتصال السحابي</b><p>الأرقام والتحويلات وساعات العمل والربط مع بتركس24 وجودة المكالمات.</p></div>
-      <div><small>بنية تحتية</small><b>الاستضافات والسيرفرات</b><p>استضافة HostGator وخادم المنصة الجديدة: التحديثات والمراقبة والنسخ والموارد.</p></div>
-      <div><small>بنية تحتية</small><b>النطاقات وDNS وSSL</b><p>كل النطاقات والسجلات والشهادات في سجل واحد، مع تنبيهات قبل انتهائها.</p></div>
-      <div><small>تواصل</small><b>البريد الإلكتروني</b><p>الصناديق والمجموعات، وإعداد SPF وDKIM وDMARC، ودراسة فصل البريد عن استضافة الموقع.</p></div>
-      <div><small>أدوات العمل</small><b>بتركس24</b><p>المستخدمون والأقسام، وقنوات CRM ومراحلها، والأتمتة والتكامل مع المنصة.</p></div>
-      <div><small>أدوات العمل</small><b>جوجل ميت و Workspace</b><p>الحسابات والتقويمات وصلاحيات المشاركة والمساحات المشتركة.</p></div>
-      <div><small>ذكاء اصطناعي</small><b>ChatGPT وأدوات AI</b><p>إدارة المقاعد، وسياسة استخدام تمنع إدخال بيانات العملاء الحساسة.</p></div>
-      <div><small>أي جديد</small><b>أداة تُضاف لاحقاً</b><p>تقييم قبل الاشتراك: هل نحتاجها؟ هل توجد بديلة لدينا؟ كم تكلف فعلاً؟</p></div>
-    </div>
-
-    <div class="block reveal">
-      <div class="block-title"><span class="k">REGISTRY</span>السجل الموحّد للأصول التقنية (مثال للشكل)</div>
-      <div class="tbl registry">
-        <table>
-          <thead><tr><th>الخدمة</th><th>المزود</th><th>المالك</th><th>المسؤول التشغيلي</th><th>دورة الفوترة</th><th>التجديد القادم</th><th>الحالة</th></tr></thead>
-          <tbody>
-            <tr><td>استضافة dpower.sa</td><td>HostGator</td><td>دي باور</td><td>نقطتين</td><td>سنوي</td><td>— يُحدّد في التدقيق</td><td><span class="stat soon">قيد المراجعة</span></td></tr>
-            <tr><td>خادم app.dpower.sa</td><td>— يُحدّد</td><td>دي باور</td><td>نقطتين</td><td>شهري</td><td>—</td><td><span class="stat soon">قيد المراجعة</span></td></tr>
-            <tr><td>بتركس24</td><td>Bitrix24</td><td>دي باور</td><td>نقطتين</td><td>—</td><td>—</td><td><span class="stat ok">نشط</span></td></tr>
-            <tr><td>…</td><td>…</td><td>…</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div class="block reveal">
-      <div class="grid-2">
-        <div class="card"><h3>دخول الموظفين وخروجهم</h3><p>عند انضمام موظف تُجهّز حساباته في كل الأنظمة خلال يوم عمل. وعند مغادرته تُسحب كلها في نفس اليوم، وتُنقل ملكية ملفاته. لن يبقى حساب مفتوح لموظف غادر.</p></div>
-        <div class="card"><h3>المراجعة الربع سنوية للتكاليف</h3><p>نكشف المقاعد غير المستخدمة والاشتراكات المكررة والباقات الأكبر من الحاجة، ونقدّم توصية بالتوفير مع كل مراجعة.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 07 SECURITY ============ -->
+<!-- ============ 06 SECURITY ============ -->
 <section class="ch dark" id="security">
   <div class="wrap">
     <div class="ch-head reveal">
-      <div class="ch-num">07</div>
+      <div class="ch-num">06</div>
       <div>
         <div class="ch-kicker">الأمان وحماية البيانات</div>
         <h2>منصة تحمل رواتب الموظفين وهوياتهم تُبنى بمعايير مختلفة</h2>
@@ -686,11 +613,11 @@
   </div>
 </section>
 
-<!-- ============ 08 RISKS ============ -->
+<!-- ============ 07 RISKS ============ -->
 <section class="ch tint" id="risks">
   <div class="wrap">
     <div class="ch-head reveal">
-      <div class="ch-num">08</div>
+      <div class="ch-num">07</div>
       <div>
         <div class="ch-kicker">إدارة المخاطر</div>
         <h2>ما قد يحدث، وكيف نستعد له</h2>
@@ -702,7 +629,7 @@
         <tbody>
           <tr><td>بيانات المنصة القديمة غير نظيفة أو غير مكتملة</td><td><span class="sev h">عالٍ</span></td><td>مرحلة تنظيف مستقلة، ونقلتان تجريبيتان، وتقرير مطابقة يُعتمد قبل أي انتقال.</td></tr>
           <tr><td>مقاومة الفريق للتغيير أو تراجع الإنتاجية وقت الانتقال</td><td><span class="sev m">متوسط</span></td><td>تشغيل متوازٍ، وتدريب حسب الدور، ودعم مباشر في الأسبوع الأول، وانتقال على دفعات إن لزم.</td></tr>
-          <tr><td>فقدان الوصول لحساب مزود أو نطاق مسجّل باسم شخص</td><td><span class="sev h">عالٍ</span></td><td>جرد الملكية في الأسبوعين الأولين، ونقل كل حساب إلى بريد مؤسسي باسم دي باور.</td></tr>
+          <tr><td>فقدان الوصول لاستضافة إحدى المنصتين أو نطاقها لأنه مسجّل باسم شخص</td><td><span class="sev h">عالٍ</span></td><td>جرد ملكية حسابات المنصتين في الأسبوعين الأولين، ونقلها إلى بريد مؤسسي باسم دي باور.</td></tr>
           <tr><td>توسع النطاق أثناء التنفيذ</td><td><span class="sev m">متوسط</span></td><td>نقاط اعتماد مكتوبة، وكل طلب جديد يُقدّر ويُرتّب في خارطة الطريق بدل إضافته فوراً.</td></tr>
           <tr><td>تعطل استضافة المنصة القديمة قبل اكتمال الانتقال</td><td><span class="sev m">متوسط</span></td><td>نسخ احتياطي يومي خارجي وخطة استعادة مجرّبة على خادم بديل.</td></tr>
           <tr><td>خلل في الصلاحيات يكشف بيانات لغير المخوّلين</td><td><span class="sev l">منخفض</span></td><td>اختبار صلاحيات كل دور قبل الانتقال، ومراجعة شاملة بعده مباشرة.</td></tr>
@@ -712,11 +639,11 @@
   </div>
 </section>
 
-<!-- ============ 09 OWNERSHIP ============ -->
+<!-- ============ 08 OWNERSHIP ============ -->
 <section class="ch dark" id="ownership">
   <div class="wrap">
     <div class="ch-head reveal">
-      <div class="ch-num">09</div>
+      <div class="ch-num">08</div>
       <div>
         <div class="ch-kicker">ضمانات الملكية</div>
         <h2>بياناتكم وحساباتكم ملك لدي باور</h2>
@@ -732,11 +659,11 @@
   </div>
 </section>
 
-<!-- ============ 10 KPIs ============ -->
+<!-- ============ 09 KPIs ============ -->
 <section class="ch" id="kpi">
   <div class="wrap">
     <div class="ch-head reveal">
-      <div class="ch-num">10</div>
+      <div class="ch-num">09</div>
       <div>
         <div class="ch-kicker">مؤشرات النجاح</div>
         <h2>أرقام تحاسبوننا عليها</h2>
@@ -747,18 +674,16 @@
       <div><div class="v">95%+</div><b>الالتزام بمستويات الخدمة</b><p>من الطلبات تُعالج ضمن الوقت المتفق عليه لأولويتها.</p></div>
       <div><div class="v">99.5%+</div><b>توفّر المنصة الجديدة</b><p>شهرياً، بقياس من أداة مراقبة مستقلة.</p></div>
       <div><div class="v">100%</div><b>مطابقة البيانات المنقولة</b><p>في الأعداد والمجاميع قبل اعتماد الانتقال.</p></div>
-      <div><div class="v">0</div><b>انقطاع بسبب تجديد فائت</b><p>لا خدمة ولا نطاق ولا شهادة تتوقف لأن أحداً نسي تجديدها.</p></div>
-      <div><div class="v ar">يوم واحد</div><b>جاهزية حسابات الموظف الجديد</b><p>وسحب حسابات المغادر في نفس اليوم.</p></div>
       <div><div class="v">100%</div><b>جاهزية الفريق قبل الانتقال</b><p>كل موظف تلقّى التدريب ولديه حسابه وصلاحياته قبل يوم الانتقال.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ============ 11 NEXT ============ -->
+<!-- ============ 10 NEXT ============ -->
 <section class="ch dark" id="next">
   <div class="wrap">
     <div class="ch-head reveal">
-      <div class="ch-num">11</div>
+      <div class="ch-num">10</div>
       <div>
         <div class="ch-kicker">الخطوات التالية</div>
         <h2>ثلاث خطوات للبدء</h2>
@@ -766,7 +691,7 @@
     </div>
     <div class="steps reveal">
       <div class="step"><div class="sn">01</div><b>اعتماد العرض الفني والمالي</b><p>مراجعة العرضين من إدارة دي باور واعتمادهما، ثم توقيع العقد واتفاقية مستوى الخدمة.</p><a class="step-link" href="/dpower-financial" target="_top">اطّلع على العرض المالي ←</a></div>
-      <div class="step"><div class="sn">02</div><b>اتفاقية السرية والوصول</b><p>توقيع اتفاقية عدم إفصاح، ثم منح صلاحيات الوصول للمنصتين والخوادم والمزودين.</p></div>
+      <div class="step"><div class="sn">02</div><b>اتفاقية السرية والوصول</b><p>توقيع اتفاقية عدم إفصاح، ثم منح صلاحيات الوصول للمنصتين واستضافتهما.</p></div>
       <div class="step"><div class="sn">03</div><b>انطلاق العمل</b><p>تفعيل قناة الطلبات، ونسخ احتياطي ومراقبة للمنصتين، وبدء التدقيق التقني.</p></div>
     </div>
     <div class="closing">
